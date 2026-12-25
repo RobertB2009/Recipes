@@ -237,6 +237,42 @@
     "tags": [],
     "favorite": false,
     "notes": ""
+},
+{
+    "id": "tater-wedges",
+    "name": "Tater Wedges",
+    "description": "",
+    "category": "Other",
+    "image": "🥔",
+    "prepTime": 5,
+    "cookTime": 17,
+    "servings": 1,
+    "ingredients": [
+        {
+            "amount": 1,
+            "unit": "Tray sliced to wedges",
+            "name": "Taters"
+        },
+        {
+            "amount": 3,
+            "unit": "tbsp",
+            "name": "Oil per bowl"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Of each seasoning of choice"
+        }
+    ],
+    "instructions": [
+        "Slice the taters into thin-medium wedges",
+        "Put in mixing bowl add oil and seasonings",
+        "Line a tray single layer air fry for 17 minutes, if multiple trays shuffle half way through"
+    ],
+    "tags": [],
+    "favorite": false,
+    "notes": "Salt, pepper, onion powder, garlic powder, steak seasoning, bayou cajun"
 }
+
 
 ]

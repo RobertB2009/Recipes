@@ -480,7 +480,7 @@ function startCookingMode() {
                     <div class="cooking-ingredient">
 
                         <strong>
-                            $formatAmount(ingredient.amount * Number(document.getElementById("servingsDisplay").textContent) / recipe.servings)
+                            ${formatAmount(ingredient.amount * Number(document.getElementById("servingsDisplay").textContent) / recipe.servings)}
                         </strong>
 
                         <span>

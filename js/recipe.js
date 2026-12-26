@@ -160,10 +160,7 @@ function displayRecipe(recipe) {
         👨‍🍳 Cooking Mode
     </button>
 
-</div>
-                </div>
-
-
+           </div>
                 <ul id="ingredientList" class="ingredient-list"></ul>
 
             </div>

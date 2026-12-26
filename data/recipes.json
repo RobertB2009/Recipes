@@ -273,6 +273,56 @@
     "tags": [],
     "favorite": false,
     "notes": "Salt, pepper, onion powder, garlic powder, steak seasoning, bayou cajun"
+},
+{
+    "id": "steak-seasoning",
+    "name": "Steak Seasoning",
+    "description": "",
+    "category": "Other",
+    "image: "🥩",
+    "prepTime": 2,
+    "cookTime": 5,
+    "servings": 1,
+    "ingredients": [
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Salt"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Pepper"
+        },
+        {
+            "amount": 0.5,
+            "unit": "tbsp",
+            "name": "Steak Seasoning Grinder"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Garlic Powder"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Onion Powder"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Sriracha Rub"
+        }
+    ],
+    "instructions": [
+        "Prepare Steak(s) for seasoning",
+        "Shake thin layer of each seasoning on all sides of steak gently pat in and roll around",
+        "Let sit 1+ Hour(s) refrigerated then cook"
+    ],
+    "tags": [],
+    "favorite": false,
+    "notes": "Change amounts per steak size.\n1 Table Spoon of each is plenty for a tomahawk or 2 packs of Tips. \nBest and only way to get a good steak is on the wood fire Grill"
 }
 
 

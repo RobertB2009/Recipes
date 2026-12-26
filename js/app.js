@@ -155,6 +155,25 @@ if (searchInput) {
 
 }
 
+let activeCategory = "";
+
+document.querySelectorAll(".categories button").forEach((button) => {
+
+    button.addEventListener("click", () => {
+
+        const category = button.textContent.trim().split(" ").pop();
+
+        activeCategory = activeCategory === category ? "" : category;
+
+        displayRecipes(
+            activeCategory
+                ? recipes.filter(recipe => recipe.category === activeCategory)
+                : recipes
+        );
+
+    });
+
+});
 
 // =========================
 // START APP

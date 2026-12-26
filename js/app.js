@@ -69,7 +69,7 @@ function displayRecipes(recipeList) {
             <div class="recipe-info">
 
                 <span class="recipe-category">
-                    ${recipe.category}
+                    ${[].concat(recipe.category).join(", ")}
                 </span>
 
                 <h3>${recipe.name}</h3>
@@ -167,7 +167,7 @@ document.querySelectorAll(".categories button").forEach((button) => {
 
         displayRecipes(
             activeCategory
-                ? recipes.filter(recipe => recipe.category === activeCategory)
+                ? recipes.filter(recipe => [].concat(recipe.category).includes(category))
                 : recipes
         );
 

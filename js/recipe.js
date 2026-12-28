@@ -97,19 +97,19 @@ function displayRecipe(recipe) {
                 <div class="recipe-details">
 
                     <div>
-                        <span>⏱️</span>
+                        <span>⏳</span>
                         <strong>${totalTime} min</strong>
                         <small>Total Time</small>
                     </div>
 
                     <div>
-                        <span>🔥</span>
+                        <span>⏱️</span>
                         <strong>${recipe.prepTime} min</strong>
                         <small>Prep</small>
                     </div>
 
                     <div>
-                        <span>🍳</span>
+                        <span>⏲️</span>
                         <strong>${recipe.cookTime} min</strong>
                         <small>Cook</small>
                     </div>
@@ -157,7 +157,7 @@ function displayRecipe(recipe) {
     </div>
 
     <button id="cookingModeButton" class="cooking-mode-button">
-        👨‍🍳 Cooking Mode
+        ▫️Cooking Mode
     </button>
 
            </div>
@@ -506,7 +506,7 @@ function startCookingMode() {
                 ? `
                     <div class="cooking-notes">
 
-                        <h2>📝 Notes</h2>
+                        <h2>Notes</h2>
 
                         <p>
                             ${recipe.notes}
@@ -539,7 +539,7 @@ function startCookingMode() {
 
                 <div class="cooking-ingredients">
 
-                    <h2>🥣 Ingredients</h2>
+                    <h2>Ingredients</h2>
 
                     <div class="cooking-ingredient-list">
 

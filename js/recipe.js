@@ -157,7 +157,7 @@ function displayRecipe(recipe) {
     </div>
 
     <button id="cookingModeButton" class="cooking-mode-button">
-        ▫️Cooking Mode
+        Cooking Mode
     </button>
 
            </div>

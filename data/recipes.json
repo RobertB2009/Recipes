@@ -1,17 +1,17 @@
 [
     {
-        "id": "flv1Tortillas",
-        "name": "FlourTortillasV1",
-        "description": "decent and easy Tortillas",
+        "id": "flTortillas",
+        "name": "FlourTortillas",
+        "description": "decent and easy Tortillas. 159g ~ 3/4Cup, 250g ~ 2Cups",
         "category": "Bread",
         "image": "🌯",
-        "prepTime": 5,
-        "cookTime": 10,
-        "servings": 8,
+        "prepTime": 30,
+        "cookTime": 12,
+        "servings": 6,
         "ingredients": [
             {
-                "amount": 2,
-                "unit": "cup",
+                "amount": 250,
+                "unit": "g",
                 "name": "all-purpose flour"
             },
             {
@@ -20,8 +20,8 @@
                 "name": "salt"
             },
             {
-                "amount": 0.75,
-                "unit": "cup",
+                "amount": 159,
+                "unit": "g",
                 "name": "warm Water"
             },
             {
@@ -31,13 +31,12 @@
             }
         ],
         "instructions": [
-            "Mix the flour, water, oil, and salt.",
-            "(optional)Rest dough covered 20 minutes to soften",
-            "transfer dough to floured surface.",
-            "knead until smooth.",
-            "split into tortilla servings(originally 8).",
-            "roll each paper thin.",
-            "cook 1-2 minutes per side or until golden over medium heat."
+            "Mix the flour, salt, oil, and water.",
+            "knead for 3-5 minutes or until smooth, sprinkle light coating of flour to bowl",
+            "rest coverd for 15-20 minutes",
+            "transfer dough to floured surface split into tortilla servings(originally 6).",
+            "add a light coating of flour to surface and pin, roll each tortilla thin.",
+            "cook 30s - 1m per side or until golden with light browning spots over medium-high heat."
         ],
         "tags": [
             "Tortillas",
@@ -45,10 +44,11 @@
             "dessert",
             "dinner",
             "lunch",
-            "breakfast"
+            "breakfast",
+            "snacks"
         ],
-        "favorite": false,
-        "notes": "little hard to roll, easy to burn, dont stack raw dough!"
+        "favorite": true,
+        "notes": "Easy to burn, dont stack uncooked dough!"
     },
     {
     "id": "beefy-pasta-rice",

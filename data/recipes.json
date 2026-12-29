@@ -329,6 +329,7 @@
     "name": "Chicken Seasoning",
     "description": "",
     "category": "Other",
+    "image": "🍗",
     "prepTime": 2,
     "cookTime": 5,
     "servings": 1,
@@ -365,11 +366,13 @@
         }
     ],
     "instructions": [
-        "Sprinkle onto chicken"
+        "Prep chicken for cooking",
+        "Sprinkle seasonings onto chicken",
+        "Cook chicken"
     ],
     "tags": [],
     "favorite": false,
-    "notes": ""
+    "notes": "Change amounts depending on amount of chicken being cooked."
 }
 
 

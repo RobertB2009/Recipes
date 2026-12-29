@@ -393,6 +393,8 @@ recipeForm.addEventListener("submit", (event) => {
         description: description,
 
         category: category,
+        
+        image: document.getElementById("recipeImage").value.trim() || "🍴",
 
         prepTime: prepTime,
 

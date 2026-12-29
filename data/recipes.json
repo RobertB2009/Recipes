@@ -323,6 +323,53 @@
     "tags": [],
     "favorite": false,
     "notes": "Change amounts per steak size.\n1 Table Spoon of each is plenty for a tomahawk or 2 packs of Tips. \nBest and only way to get a good steak is on the wood fire Grill"
+},
+{
+    "id": "chicken-seasoning",
+    "name": "Chicken Seasoning",
+    "description": "",
+    "category": "Other",
+    "prepTime": 2,
+    "cookTime": 5,
+    "servings": 1,
+    "ingredients": [
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Salt"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Pepper"
+        },
+        {
+            "amount": 1,
+            "unit": "tsp",
+            "name": "Paprika"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Garlic Powder"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Onion Powder"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Bayou Cajun"
+        }
+    ],
+    "instructions": [
+        "Sprinkle onto chicken"
+    ],
+    "tags": [],
+    "favorite": false,
+    "notes": ""
 }
 
 

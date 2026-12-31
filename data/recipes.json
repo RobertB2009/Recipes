@@ -275,6 +275,111 @@
     "notes": "Salt, pepper, onion powder, garlic powder, steak seasoning, bayou cajun"
 },
 {
+  "id": "italianPastaSalad",
+  "name": "ItalianPastaSalad",
+  "description": "Creamy, tangy tricolor rotini pasta salad loaded with finely diced cheese cubes, pepperoni, salami, banana peppers, and cherry tomatoes.",
+  "category": "Salad",
+  "image": "🥗",
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 6,
+  "ingredients": [
+    {
+      "amount": 12,
+      "unit": "oz",
+      "name": "tricolor rotini pasta"
+    },
+    {
+      "amount": 1,
+      "unit": "cup",
+      "name": "mayonnaise"
+    },
+    {
+      "amount": 2,
+      "unit": "tbsp",
+      "name": "red wine vinegar"
+    },
+    {
+      "amount": 0.5,
+      "unit": "tsp",
+      "name": "salt"
+    },
+    {
+      "amount": 0.5,
+      "unit": "tsp",
+      "name": "red pepper flakes"
+    },
+    {
+      "amount": 1,
+      "unit": "tsp",
+      "name": "dried oregano"
+    },
+    {
+      "amount": 1,
+      "unit": "tsp",
+      "name": "Italian seasoning"
+    },
+    {
+      "amount": 1,
+      "unit": "tsp",
+      "name": "garlic powder"
+    },
+    {
+      "amount": 225,
+      "unit": "g",
+      "name": "cheese cubes (8 oz), each cube quartered into small bite-sized pieces"
+    },
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "banana peppers, drained (1/3 cup)"
+    },
+    {
+      "amount": 75,
+      "unit": "g",
+      "name": "red onion, finely chopped (about 1/2 medium onion)"
+    },
+    {
+      "amount": 175,
+      "unit": "g",
+      "name": "cherry tomatoes, sliced (1 heaping cup)"
+    },
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "pepperoni, chopped or sliced (1/3 cup)"
+    },
+    {
+      "amount": 50,
+      "unit": "g",
+      "name": "salami, chopped or sliced (1/3 cup)"
+    },
+    {
+      "amount": 3,
+      "unit": "tbsp",
+      "name": "grated Parmesan cheese (to taste)"
+    }
+  ],
+  "instructions": [
+    "Boil the tricolor rotini according to package directions until al dente, then drain and rinse with cold water to cool completely.",
+    "Cut each store-bought cheese cube in half lengthwise and crosswise to make 4 smaller bite-sized pieces per cube.",
+    "In a large mixing bowl, whisk together the mayonnaise, red wine vinegar, salt, red pepper flakes, dried oregano, Italian seasoning, and garlic powder until smooth.",
+    "Add the cooled rotini, quartered cheese pieces, drained banana peppers, chopped red onion, sliced cherry tomatoes, pepperoni, salami, and Parmesan cheese to the dressing.",
+    "Toss everything together until evenly coated, then chill in the refrigerator for at least 30 minutes before serving."
+  ],
+  "tags": [
+    "pasta",
+    "salad",
+    "side",
+    "dinner",
+    "lunch",
+    "Italian",
+    "cold"
+  ],
+  "favorite": true,
+  "notes":""
+},
+{
     "id": "steak-seasoning",
     "name": "Steak Seasoning",
     "description": "",

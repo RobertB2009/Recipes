@@ -374,7 +374,6 @@
     "favorite": false,
     "notes": "Change amounts depending on amount of chicken being cooked."
 },
-//in testing
 {
     "id": "scallionPancakes",
     "name": "ScallionPancakes",

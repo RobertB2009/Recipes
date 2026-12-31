@@ -373,7 +373,188 @@
     "tags": [],
     "favorite": false,
     "notes": "Change amounts depending on amount of chicken being cooked."
-}
+},
+//in testing
+{
+    "id": "scallionPancakes",
+    "name": "ScallionPancakes",
+    "description": "Crispy, flaky New England Chinese takeout-style scallion pancakes with a chewy interior.",
+    "category": "Appetizer",
+    "image": "🥡",
+    "prepTime": 50,
+    "cookTime": 20,
+    "servings": 4,
+    "ingredients": [
+      {
+        "amount": 250,
+        "unit": "g",
+        "name": "all-purpose flour (dough)"
+      },
+      {
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "fine salt (dough)"
+      },
+      {
+        "amount": 180,
+        "unit": "g",
+        "name": "boiling water"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "cold water"
+      },
+      {
+        "amount": 3,
+        "unit": "tbsp",
+        "name": "neutral cooking oil (oil paste)"
+      },
+      {
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "toasted sesame oil (oil paste)"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "all-purpose flour (oil paste)"
+      },
+      {
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "fine salt (oil paste)"
+      },
+      {
+        "amount": 1,
+        "unit": "cup",
+        "name": "finely sliced scallions"
+      },
+      {
+        "amount": 5,
+        "unit": "tbsp",
+        "name": "neutral cooking oil (for frying)"
+      },
+      {
+        "amount": 3,
+        "unit": "tbsp",
+        "name": "soy sauce (dipping sauce)"
+      },
+      {
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "rice vinegar (dipping sauce)"
+      },
+      {
+        "amount": 1,
+        "unit": "tsp",
+        "name": "toasted sesame oil (dipping sauce)"
+      },
+      {
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "sugar (dipping sauce)"
+      }
+    ],
+    "instructions": [
+      "Whisk 250g flour and 0.5 tsp salt in a bowl, then slowly stir in 180g boiling water until shaggy clumps form.",
+      "Add cold water and knead on a lightly floured surface for 5-7 minutes until smooth and elastic.",
+      "Cover dough and rest at room temperature for 30 minutes.",
+      "Mix 3 tbsp neutral oil, 1 tbsp sesame oil, 2 tbsp flour, and 0.5 tsp salt into a smooth paste; whisk dipping sauce ingredients in a separate bowl.",
+      "Divide rested dough into 4 balls and roll one out into a thin 10-12 inch circle or rectangle.",
+      "Brush a thin layer of oil paste over the dough leaving a 0.5-inch border, then scatter 1/4 cup sliced scallions evenly on top.",
+      "Roll dough tightly into a log, coil into a spiral tucking the tail underneath, repeat with remaining balls, and rest 10 minutes.",
+      "Gently roll each coil into a 7-8 inch disc about 1/4-inch thick without crushing the layers.",
+      "Heat 2 tbsp neutral oil in a skillet over medium heat and fry each pancake 2-3 minutes per side until golden and blistered, adding oil as needed.",
+      "Cut each pancake into 4 or 6 wedges and serve immediately with dipping sauce."
+    ],
+    "tags": [
+      "Chinese",
+      "takeout",
+      "appetizer",
+      "snacks",
+      "bread",
+      "side"
+    ],
+    "favorite": true,
+    "notes": "Do not skip the 30-minute dough rest so the gluten relaxes enough to roll thin."
+  },
+  {
+    "id": "crabRangoon",
+    "name": "CrabRangoon",
+    "description": "Crispy fried New England Chinese takeout-style wontons filled with sweet and savory imitation crab and cream cheese.",
+    "category": "Appetizer",
+    "image": "🥟",
+    "prepTime": 25,
+    "cookTime": 10,
+    "servings": 24,
+    "ingredients": [
+      {
+        "amount": 8,
+        "unit": "oz",
+        "name": "cream cheese, softened"
+      },
+      {
+        "amount": 6,
+        "unit": "oz",
+        "name": "imitation crab (surimi), finely minced"
+      },
+      {
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "finely sliced scallions (green parts)"
+      },
+      {
+        "amount": 1,
+        "unit": "tsp",
+        "name": "Worcestershire sauce"
+      },
+      {
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "amount": 1,
+        "unit": "tsp",
+        "name": "sugar"
+      },
+      {
+        "amount": 0.25,
+        "unit": "tsp",
+        "name": "salt"
+      },
+      {
+        "amount": 24,
+        "unit": "count",
+        "name": "square wonton wrappers"
+      },
+      {
+        "amount": 4,
+        "unit": "cups",
+        "name": "neutral cooking oil (for deep frying)"
+      }
+    ],
+    "instructions": [
+      "Mix softened cream cheese, minced imitation crab, scallions, Worcestershire sauce, garlic powder, sugar, and salt until smooth.",
+      "Place 1 heaping teaspoon of filling in the center of a wonton wrapper.",
+      "Moisten all four edges of the wrapper with water using a finger.",
+      "Bring all four corners up together to the center and pinch seams tightly to seal into a star shape with no air pockets.",
+      "Heat neutral oil in a heavy pot or deep fryer to 350F.",
+      "Fry rangoons in small batches for 2-3 minutes until golden brown and blistered.",
+      "Drain on a wire rack or paper towels and serve warm with applesauce-based duck sauce or sweet and sour sauce."
+    ],
+    "tags": [
+      "Chinese",
+      "takeout",
+      "appetizer",
+      "snacks",
+      "fried",
+      "seafood"
+    ],
+    "favorite": true,
+    "notes": "Press out all air around the filling before sealing so the wontons do not burst in the hot oil."
+  }
 
 
 ]

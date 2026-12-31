@@ -275,8 +275,8 @@
     "notes": "Salt, pepper, onion powder, garlic powder, steak seasoning, bayou cajun"
 },
 {
-  "id": "italianPastaSalad",
-  "name": "ItalianPastaSalad",
+  "id": "PastaSalad",
+  "name": "Pasta Salad",
   "description": "Creamy, tangy tricolor rotini pasta salad loaded with finely diced cheese cubes, pepperoni, salami, banana peppers, and cherry tomatoes.",
   "category": "Salad",
   "image": "🥗",

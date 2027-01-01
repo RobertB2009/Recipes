@@ -150,6 +150,57 @@
     "notes": ""
 },
 {
+    "id": "bread-loaf",
+    "name": "Bread Loaf",
+    "description": "",
+    "category": "Bread",
+    "image": "🍞",
+    "prepTime": 120,
+    "cookTime": 35,
+    "servings": 10,
+    "ingredients": [
+        {
+            "amount": 1.5,
+            "unit": "cup",
+            "name": "Warm Water"
+        },
+        {
+            "amount": 1,
+            "unit": "Packet",
+            "name": "Yeast"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Sugar"
+        },
+        {
+            "amount": 1,
+            "unit": "tbsp",
+            "name": "Salt"
+        },
+        {
+            "amount": 3,
+            "unit": "cup",
+            "name": "Flour"
+        },
+        {
+            "amount": 2,
+            "unit": "tbsp",
+            "name": "Butter"
+        }
+    ],
+    "instructions": [
+        "Add warm water, yeast, and sugar to bowl. Mix, rest 5 minutes.",
+        "Add salt and flour, mix 2 minutes, rest 1 1/2 hours covered.",
+        "Flour surface dump dough fold all 4 sides inward. Add to baking pan make tinfoil tent rest 20 minutes.",
+        "Bake @450° 30 minutes, remove tinfoil bake 5 more minutes. Brush with butter or honey butter, cool bread for 20 minutes slice and serve."
+    ],
+    "tags": [],
+    "favorite": false,
+    "notes": ""
+},
+{
     "id": "cheesy-beefy-broccoli-mac",
     "name": "Cheesy Beefy Broccoli Mac",
     "description": "Cheesy Beefy Broccoli Yummy Easy",
